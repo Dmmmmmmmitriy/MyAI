@@ -1,0 +1,10 @@
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\bin\Debug\MO32_1_Postrichev_calculatorAI.exe.config
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\bin\Debug\MO32_1_Postrichev_calculatorAI.exe
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\bin\Debug\MO32_1_Postrichev_calculatorAI.pdb
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\obj\Debug\MO32_1_Postrichev_calculatorAI.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\obj\Debug\MO32_1_Postrichev_calculatorAI.FormMain.resources
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\obj\Debug\MO32_1_Postrichev_calculatorAI.Properties.Resources.resources
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\obj\Debug\MO32_1_Postrichev_calculatorAI.csproj.GenerateResource.cache
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\obj\Debug\MO32_1_Postrichev_calculatorAI.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\obj\Debug\MO32_1_Postrichev_calculatorAI.exe
+C:\Users\User\Desktop\MyAI\MO32_Postrichev_calculatorAI\MO32_1_Postrichev_calculatorAI\obj\Debug\MO32_1_Postrichev_calculatorAI.pdb
